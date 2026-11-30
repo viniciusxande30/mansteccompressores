@@ -160,6 +160,11 @@ $dateModified = "2026-06-09";
           Entre em contato agora e solicite uma avaliação técnica especializada.
         </p>
 
+        <h3>Conteúdos relacionados</h3>
+        <p>
+          Entenda as causas de <a href="{{ URL('/') }}/blog/oleo-na-linha-de-ar-comprimido">óleo na linha de ar comprimido</a>, veja como escolher <a href="{{ URL('/') }}/blog/filtro-coalescente-em-ar-comprimido">filtros coalescentes</a> e compare <a href="{{ URL('/') }}/blog/secador-refrigerado-vs-adsorcao">secadores refrigerados e por adsorção</a>.
+        </p>
+
       </div>
     </div>
   </div>

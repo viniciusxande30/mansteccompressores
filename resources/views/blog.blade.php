@@ -3,6 +3,14 @@ $kw = "blog manstec compressores, manutenção de compressores de ar, eficiênci
 $metaTitle = "Blog Manstec | Compressores de Ar, Manutenção e Eficiência";
 $metaDescription = "Conteúdos técnicos sobre compressores de ar, manutenção industrial, eficiência energética, redes de ar comprimido e redução de paradas.";
 $maintenanceCluster = [
+  ['slug' => 'sinais-de-manutencao-em-compressor-de-ar', 'title' => 'Sinais de Manutenção em Compressor de Ar: Quando Agir', 'image' => 's1-img-1-opt.jpg'],
+  ['slug' => 'compressor-subdimensionado', 'title' => 'Compressor Subdimensionado: Sinais e Como Corrigir', 'image' => 's1-img-2-opt.jpg'],
+  ['slug' => 'quando-trocar-compressor-de-ar-industrial', 'title' => 'Quando Trocar o Compressor de Ar Industrial?', 'image' => 's1-img-3-opt.jpg'],
+  ['slug' => 'compressor-ligando-e-desligando-toda-hora', 'title' => 'Compressor Ligando e Desligando Toda Hora: Causas e Diagnóstico', 'image' => 's1-img-1-opt.jpg'],
+  ['slug' => 'oleo-na-linha-de-ar-comprimido', 'title' => 'Óleo na Linha de Ar Comprimido: Causas, Riscos e Soluções', 'image' => 's1-img-2-opt.jpg'],
+  ['slug' => 'como-dimensionar-reservatorio-de-ar-comprimido', 'title' => 'Como Dimensionar Reservatório de Ar Comprimido', 'image' => 's1-img-3-opt.jpg'],
+  ['slug' => 'consumo-de-energia-do-compressor-de-ar', 'title' => 'Consumo de Energia do Compressor de Ar: Como Reduzir', 'image' => 's1-img-1-opt.jpg'],
+  ['slug' => 'custo-manutencao-compressor-de-ar', 'title' => 'Custo de Manutenção de Compressor de Ar: O Que Influencia', 'image' => 's1-img-2-opt.jpg'],
   ['slug' => 'manutencao-de-compressores-no-alto-tiete', 'title' => 'Manutenção de Compressores no Alto Tietê: Planejamento e Diagnóstico', 'image' => 's1-img-1-opt.jpg'],
   ['slug' => 'assistencia-tecnica-compressor-mogi-das-cruzes', 'title' => 'Assistência Técnica de Compressor em Mogi das Cruzes', 'image' => 's1-img-2-opt.jpg'],
   ['slug' => 'compressor-de-ar-em-suzano', 'title' => 'Compressor de Ar em Suzano: Manutenção e Diagnóstico', 'image' => 's1-img-3-opt.jpg'],

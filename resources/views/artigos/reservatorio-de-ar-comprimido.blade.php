@@ -145,6 +145,11 @@ $dateModified = "2026-06-29";
                 <p>
                     Entre em contato com a <strong>Manstec Compressores</strong> e receba apoio para dimensionar ou revisar o reservatorio de ar comprimido da sua operacao.
                 </p>
+
+                <h3>Conteúdos relacionados</h3>
+                <p>
+                    Aprofunde o <a href="{{ URL('/') }}/blog/como-dimensionar-reservatorio-de-ar-comprimido">dimensionamento de reservatório de ar comprimido</a>, veja como investigar um <a href="{{ URL('/') }}/blog/compressor-ligando-e-desligando-toda-hora">compressor com ciclos curtos</a> e consulte os cuidados com a <a href="{{ URL('/') }}/blog/nr13-em-compressores">NR-13 em compressores</a>.
+                </p>
             </div>
         </div>
     </div>

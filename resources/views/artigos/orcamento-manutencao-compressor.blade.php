@@ -16,7 +16,7 @@ $articleSections = [
  ['title' => 'Como comparar propostas de manutenção?', 'paragraphs' => ['Compare escopo, itens incluídos, especificações, prazo de atendimento e recomendações. A proposta com menor valor inicial pode não contemplar a causa da falha ou a qualidade necessária para a aplicação.'], 'items' => []],
  ['title' => 'Transforme a cotação em plano de ação', 'paragraphs' => ['Após o diagnóstico, priorize medidas que protejam a produção. Ações urgentes, preventivas e de eficiência podem ser organizadas em etapas conforme a criticidade e o orçamento da fábrica.'], 'items' => []],
 ];
-$articleRelatedText = 'Antes de solicitar sua proposta, use o <a href="'.URL('/').'/blog/checklist-completo">checklist de compressor de ar</a>, veja como funciona a <a href="'.URL('/').'/blog/revisao-de-compressor-de-ar">revisão de compressor</a> e conheça os benefícios de uma <a href="'.URL('/').'/blog/empresa-de-manutencao">empresa especializada em manutenção</a>.';
+$articleRelatedText = 'Antes de solicitar sua proposta, use o <a href="'.URL('/').'/blog/checklist-completo">checklist de compressor de ar</a>, veja como funciona a <a href="'.URL('/').'/blog/revisao-de-compressor-de-ar">revisão de compressor</a>, entenda o <a href="'.URL('/').'/blog/custo-manutencao-compressor-de-ar">custo da manutenção de compressor de ar</a> e conheça os benefícios de uma <a href="'.URL('/').'/blog/empresa-de-manutencao">empresa especializada em manutenção</a>.';
 @endphp
 @include('includes.top')
 @include('includes.article-cluster-template')

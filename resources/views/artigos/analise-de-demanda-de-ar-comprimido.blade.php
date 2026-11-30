@@ -168,6 +168,7 @@ $dateModified = "2026-08-10";
                     <li><a href="{{ URL('/') }}/blog/compressor-com-inversor">Compressor com Inversor de Frequência</a></li>
                     <li><a href="{{ URL('/') }}/blog/deteccao-ultrassonica-de-vazamentos">Detecção Ultrassônica de Vazamentos</a></li>
                     <li><a href="{{ URL('/') }}/blog/recuperacao-de-calor-em-compressores">Recuperação de Calor em Compressores</a></li>
+                    <li><a href="{{ URL('/') }}/blog/compressor-subdimensionado">Compressor Subdimensionado: Sinais e Como Corrigir</a></li>
                 </ul>
 
                 <h3>Conclusão</h3>

@@ -355,6 +355,14 @@ $router->get('/blog/compressor-parafuso-ou-pistao', function () {return view('ar
 $router->get('/blog/compressor-de-ar-para-pintura-industrial', function () {return view('artigos.compressor-de-ar-para-pintura-industrial');});
 $router->get('/blog/compressor-para-ferramentas-pneumaticas', function () {return view('artigos.compressor-para-ferramentas-pneumaticas');});
 $router->get('/blog/compressor-de-ar-industria-alimenticia', function () {return view('artigos.compressor-de-ar-industria-alimenticia');});
+$router->get('/blog/compressor-ligando-e-desligando-toda-hora', function () {return view('artigos.compressor-ligando-e-desligando-toda-hora');});
+$router->get('/blog/oleo-na-linha-de-ar-comprimido', function () {return view('artigos.oleo-na-linha-de-ar-comprimido');});
+$router->get('/blog/como-dimensionar-reservatorio-de-ar-comprimido', function () {return view('artigos.como-dimensionar-reservatorio-de-ar-comprimido');});
+$router->get('/blog/consumo-de-energia-do-compressor-de-ar', function () {return view('artigos.consumo-de-energia-do-compressor-de-ar');});
+$router->get('/blog/custo-manutencao-compressor-de-ar', function () {return view('artigos.custo-manutencao-compressor-de-ar');});
+$router->get('/blog/sinais-de-manutencao-em-compressor-de-ar', function () {return view('artigos.sinais-de-manutencao-em-compressor-de-ar');});
+$router->get('/blog/compressor-subdimensionado', function () {return view('artigos.compressor-subdimensionado');});
+$router->get('/blog/quando-trocar-compressor-de-ar-industrial', function () {return view('artigos.quando-trocar-compressor-de-ar-industrial');});
 
 $router->get('/sitemap.xml', function () {
     $urls = [
@@ -477,6 +485,14 @@ $router->get('/sitemap.xml', function () {
         '/blog/compressor-de-ar-para-pintura-industrial',
         '/blog/compressor-para-ferramentas-pneumaticas',
         '/blog/compressor-de-ar-industria-alimenticia',
+        '/blog/compressor-ligando-e-desligando-toda-hora',
+        '/blog/oleo-na-linha-de-ar-comprimido',
+        '/blog/como-dimensionar-reservatorio-de-ar-comprimido',
+        '/blog/consumo-de-energia-do-compressor-de-ar',
+        '/blog/custo-manutencao-compressor-de-ar',
+        '/blog/sinais-de-manutencao-em-compressor-de-ar',
+        '/blog/compressor-subdimensionado',
+        '/blog/quando-trocar-compressor-de-ar-industrial',
     ];
 
     $baseUrl = rtrim(url('/'), '/');

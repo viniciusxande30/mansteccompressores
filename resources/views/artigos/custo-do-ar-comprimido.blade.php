@@ -153,6 +153,11 @@ $dateModified = "2026-06-09";
           Entre em contato agora e solicite uma análise técnica especializada.
         </p>
 
+        <h3>Conteúdos relacionados</h3>
+        <p>
+          Veja como medir o <a href="{{ URL('/') }}/blog/consumo-de-energia-do-compressor-de-ar">consumo de energia do compressor de ar</a>, reduza <a href="{{ URL('/') }}/blog/vazamentos-de-ar-comprimido">vazamentos na rede</a> e entenda o que influencia o <a href="{{ URL('/') }}/blog/custo-manutencao-compressor-de-ar">custo da manutenção do compressor</a>.
+        </p>
+
       </div>
     </div>
   </div>

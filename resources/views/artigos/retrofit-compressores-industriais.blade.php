@@ -184,6 +184,12 @@ $dateModified = "2026-06-09";
                     Com diagn&oacute;stico correto e execu&ccedil;&atilde;o t&eacute;cnica, a moderniza&ccedil;&atilde;o reduz custo operacional, melhora confiabilidade e aumenta competitividade.
                 </p>
 
+                <h3>Decis&atilde;o entre retrofit e troca</h3>
+
+                <p>
+                    Antes de definir o investimento, veja <a href="{{ URL('/') }}/blog/quando-trocar-compressor-de-ar-industrial">quando trocar um compressor de ar industrial</a>, compare a condi&ccedil;&atilde;o do equipamento com sua demanda atual e use dados de opera&ccedil;&atilde;o para escolher o melhor caminho.
+                </p>
+
                 <h3>Fale com a Manstec</h3>
 
                 <p>

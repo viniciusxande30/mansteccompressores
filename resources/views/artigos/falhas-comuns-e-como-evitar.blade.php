@@ -197,6 +197,11 @@ $dateModified = "2026-06-09";
           Entre em contato agora e solicite uma análise técnica especializada.
         </p>
 
+        <h3>Próximo passo para evitar paradas</h3>
+        <p>
+          Confira os <a href="{{ URL('/') }}/blog/sinais-de-manutencao-em-compressor-de-ar">sinais de que o compressor precisa de manutenção</a>, organize um <a href="{{ URL('/') }}/blog/plano-de-manutencao-de-compressores">plano de manutenção</a> e saiba quando buscar <a href="{{ URL('/') }}/blog/assistencia-tecnica-urgente-compressor">assistência técnica urgente</a>.
+        </p>
+
       </div>
     </div>
   </div>

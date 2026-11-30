@@ -67,6 +67,23 @@ if ($articleBaseUrl === '') {
             <h2>Conteúdos relacionados para sua operação</h2>
             <p>{!! $articleRelatedText !!}</p>
         </section>
+        @if (!empty($articleRelatedLinks))
+        <section aria-labelledby="continue-reading-title">
+            <h2 id="continue-reading-title">{{ $articleRelatedTitle ?? 'Continue a leitura' }}</h2>
+            <div class="row g-3">
+                @foreach ($articleRelatedLinks as $relatedLink)
+                <div class="col-md-6">
+                    <a class="d-block h-100 p-3 rounded border" href="{{ $relatedLink['url'] }}">
+                        <strong>{{ $relatedLink['title'] }}</strong>
+                        @if (!empty($relatedLink['description']))
+                        <span class="d-block mt-2">{{ $relatedLink['description'] }}</span>
+                        @endif
+                    </a>
+                </div>
+                @endforeach
+            </div>
+        </section>
+        @endif
         @if(!empty($articleFaq))
         <section>
             <h2>Perguntas frequentes</h2>

@@ -60,3 +60,11 @@ A cobertura regional publicada inclui Arujá, Biritiba-Mirim, Ferraz de Vasconce
 - [Plano de manutenção de compressores](https://mansteccompressores.com.br/blog/plano-de-manutencao-de-compressores): Como organizar uma rotina baseada em operação e criticidade.
 - [Vazamentos de ar comprimido](https://mansteccompressores.com.br/blog/vazamentos-de-ar-comprimido): Impactos de perdas na rede.
 - [Qualidade do ar comprimido](https://mansteccompressores.com.br/blog/qualidade-do-ar-comprimido): Tratamento de ar e impactos no processo.
+- [Compressor ligando e desligando toda hora](https://mansteccompressores.com.br/blog/compressor-ligando-e-desligando-toda-hora): Como investigar ciclos curtos, pressão e controle.
+- [Óleo na linha de ar comprimido](https://mansteccompressores.com.br/blog/oleo-na-linha-de-ar-comprimido): Causas de contaminação, riscos e tratamento do ar.
+- [Como dimensionar reservatório de ar comprimido](https://mansteccompressores.com.br/blog/como-dimensionar-reservatorio-de-ar-comprimido): Dados necessários para estabilizar pressão e atender picos de consumo.
+- [Consumo de energia do compressor de ar](https://mansteccompressores.com.br/blog/consumo-de-energia-do-compressor-de-ar): Indicadores e pontos de melhoria para reduzir desperdícios.
+- [Custo de manutenção de compressor de ar](https://mansteccompressores.com.br/blog/custo-manutencao-compressor-de-ar): Fatores que influenciam uma cotação técnica.
+- [Sinais de manutenção em compressor de ar](https://mansteccompressores.com.br/blog/sinais-de-manutencao-em-compressor-de-ar): Como reconhecer desvios antes de uma parada operacional.
+- [Compressor subdimensionado](https://mansteccompressores.com.br/blog/compressor-subdimensionado): Sinais, impactos e avaliação de capacidade do sistema.
+- [Quando trocar compressor de ar industrial](https://mansteccompressores.com.br/blog/quando-trocar-compressor-de-ar-industrial): Critérios para comparar manutenção, retrofit e substituição.
