@@ -44,7 +44,10 @@ if ($host) {
         || $configuredScheme === 'https';
     $scheme = $isHttps ? 'https' : 'http';
 
-    $app->make('url')->forceRootUrl($scheme . '://' . $host . $basePath);
+    $urlGenerator = $app->make('url');
+    $urlGenerator->forceRootUrl($scheme . '://' . $host . $basePath);
+    // Lumen replaces the root scheme unless it is also explicitly forced.
+    $urlGenerator->forceScheme($scheme);
 }
 
 $app->run($request);
