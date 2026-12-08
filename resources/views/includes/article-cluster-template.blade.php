@@ -25,7 +25,8 @@ if ($articleBaseUrl === '') {
 }
 </script>
 
-<div class="fx-services-details-area pt-120 pb-120">
+<div class="fx-services-details-area pt-120 pb-120 manstec-ornament-anchor">
+            @include('includes.christmas-ornament', ['ornament' => 'sprig', 'position' => 'right'])
     <div class="container fx-container-1"><div class="fx-services-details-container"><article class="fx-services-details-content">
         <h2>{{ $articleHeadline }}</h2>
         @foreach ($articleIntro as $paragraph)

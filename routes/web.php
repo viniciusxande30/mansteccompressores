@@ -363,6 +363,11 @@ $router->get('/blog/custo-manutencao-compressor-de-ar', function () {return view
 $router->get('/blog/sinais-de-manutencao-em-compressor-de-ar', function () {return view('artigos.sinais-de-manutencao-em-compressor-de-ar');});
 $router->get('/blog/compressor-subdimensionado', function () {return view('artigos.compressor-subdimensionado');});
 $router->get('/blog/quando-trocar-compressor-de-ar-industrial', function () {return view('artigos.quando-trocar-compressor-de-ar-industrial');});
+$router->get('/blog/manutencao-compressores-parada-fim-de-ano', function () {return view('artigos.manutencao-compressores-parada-fim-de-ano');});
+$router->get('/blog/como-religar-compressor-apos-parada-prolongada', function () {return view('artigos.como-religar-compressor-apos-parada-prolongada');});
+$router->get('/blog/compressor-de-parafuso-nao-alivia', function () {return view('artigos.compressor-de-parafuso-nao-alivia');});
+$router->get('/blog/separador-de-oleo-compressor-parafuso', function () {return view('artigos.separador-de-oleo-compressor-parafuso');});
+$router->get('/blog/plano-de-contingencia-ar-comprimido', function () {return view('artigos.plano-de-contingencia-ar-comprimido');});
 
 $router->get('/sitemap.xml', function () {
     $urls = [
@@ -493,6 +498,11 @@ $router->get('/sitemap.xml', function () {
         '/blog/sinais-de-manutencao-em-compressor-de-ar',
         '/blog/compressor-subdimensionado',
         '/blog/quando-trocar-compressor-de-ar-industrial',
+        '/blog/manutencao-compressores-parada-fim-de-ano',
+        '/blog/como-religar-compressor-apos-parada-prolongada',
+        '/blog/compressor-de-parafuso-nao-alivia',
+        '/blog/separador-de-oleo-compressor-parafuso',
+        '/blog/plano-de-contingencia-ar-comprimido',
     ];
 
     $baseUrl = rtrim(url('/'), '/');

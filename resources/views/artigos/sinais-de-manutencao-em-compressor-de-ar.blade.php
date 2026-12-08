@@ -25,6 +25,7 @@ $articleSections = [
     ['title' => 'Como transformar o sinal em ação preventiva?', 'paragraphs' => ['Reúna marca, modelo, horas de operação, sintomas e impacto na produção. Em seguida, revise o histórico de trocas de óleo, filtros, correias e outros consumíveis. Esses dados ajudam a definir se o próximo passo é manutenção programada, diagnóstico mais aprofundado ou análise da rede de ar.', 'Depois da correção, mantenha os parâmetros registrados para identificar reincidências e ajustar o plano de manutenção.'], 'items' => []],
 ];
 $articleRelatedText = 'Veja as <a href="' . $siteBaseUrl . '/blog/falhas-comuns-e-como-evitar">falhas comuns em compressores</a>, entenda por que um <a href="' . $siteBaseUrl . '/blog/compressor-nao-atinge-pressao">compressor não atinge pressão</a> e organize um <a href="' . $siteBaseUrl . '/blog/plano-de-manutencao-de-compressores">plano de manutenção</a>.';
+$articleRelatedText .= ' Veja também <a href="'.URL('/').'/blog/como-religar-compressor-apos-parada-prolongada">retomada do compressor após uma parada prolongada</a>.';
 $articleRelatedTitle = 'Próximo passo na jornada de manutenção';
 $articleRelatedLinks = [
     ['url' => $siteBaseUrl . '/blog/compressor-subdimensionado', 'title' => 'Compressor subdimensionado', 'description' => 'Entenda quando a demanda da operação supera a capacidade disponível.'],

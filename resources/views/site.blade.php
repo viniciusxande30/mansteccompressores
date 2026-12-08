@@ -160,7 +160,8 @@ details {
             </div>
         </div>
         <!-- hero-end -->
-       <div class="fx-serve-1-area fix p-relative pt-120 pb-20">
+       <div class="fx-serve-1-area fix p-relative pt-120 pb-20 manstec-ornament-anchor">
+            @include('includes.christmas-ornament', ['ornament' => 'star', 'position' => 'right'])
 
             <div class="container fx-container-1">
 
@@ -283,7 +284,8 @@ details {
 
 
          <!-- ====== CARROSSEL DE MARCAS ====== -->
-    <section class="mb-2" aria-labelledby="title-marcas">
+    <section class="mb-2 manstec-ornament-anchor" aria-labelledby="title-marcas">
+            @include('includes.christmas-ornament', ['ornament' => 'sprig', 'position' => 'left'])
       <h3 id="title-marcas" class="fx-heading-1 fw-bold mb-4 text-center">
         Marcas que confiamos
       </h3>
@@ -328,7 +330,8 @@ details {
 		
 
         <!-- services-start -->
-        <div class="fx-services-2-area bg-default pt-120 pb-120 p-relative " data-background="{{ URL('/') }}/assets/img/services/s2-bg-1-opt.webp">
+        <div class="fx-services-2-area bg-default pt-120 pb-120 p-relative manstec-ornament-anchor" data-background="{{ URL('/') }}/assets/img/services/s2-bg-1-opt.webp">
+            @include('includes.christmas-ornament', ['ornament' => 'bauble', 'position' => 'right'])
             <div class="container fx-container-1">
                 <!-- section-title -->
                 <div class="fx-services-2-scn-title mb-55">
@@ -413,7 +416,8 @@ details {
         <!-- services-end -->
 
         <!-- core-services-start -->
-        <div class="fx-core-1-area pt-120 pb-120 fix p-relative">
+        <div class="fx-core-1-area pt-120 pb-120 fix p-relative manstec-ornament-anchor">
+            @include('includes.christmas-ornament', ['ornament' => 'gift', 'position' => 'left'])
             <div class="container fx-container-1">
 
                 <!-- slider -->
@@ -758,7 +762,8 @@ details {
         </div>
         <!-- core-services-end -->
 
-        <section class="fx-serve-1-area fix pt-100 pb-100" aria-labelledby="guarulhos-title">
+        <section class="fx-serve-1-area fix pt-100 pb-100 manstec-ornament-anchor" aria-labelledby="guarulhos-title">
+            @include('includes.christmas-ornament', ['ornament' => 'star', 'position' => 'right'])
             <div class="container fx-container-1">
                 <div class="row align-items-center g-4">
                     <div class="col-lg-7">
@@ -788,7 +793,8 @@ details {
             </div>
         </section>
 
-        <section class="fx-serve-1-area fix pb-100" aria-labelledby="alto-tiete-title">
+        <section class="fx-serve-1-area fix pb-100 manstec-ornament-anchor" aria-labelledby="alto-tiete-title">
+            @include('includes.christmas-ornament', ['ornament' => 'sprig', 'position' => 'right'])
             <div class="container fx-container-1">
                 <div class="row align-items-center g-4">
                     <div class="col-lg-7">
@@ -827,7 +833,8 @@ details {
         <div class="fx-gap-12"></div>
 
         <!-- contact-us-start -->
-        <div class="fx-contact-us-1-area">
+        <div class="fx-contact-us-1-area manstec-ornament-anchor">
+            @include('includes.christmas-ornament', ['ornament' => 'bauble', 'position' => 'right'])
             <div class="container fx-container-1">
                 <div class="row align-items-center">
                     <!-- left-side -->

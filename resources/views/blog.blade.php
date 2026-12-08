@@ -3,6 +3,11 @@ $kw = "blog manstec compressores, manutenção de compressores de ar, eficiênci
 $metaTitle = "Blog Manstec | Compressores de Ar, Manutenção e Eficiência";
 $metaDescription = "Conteúdos técnicos sobre compressores de ar, manutenção industrial, eficiência energética, redes de ar comprimido e redução de paradas.";
 $maintenanceCluster = [
+  ['slug' => 'manutencao-compressores-parada-fim-de-ano', 'title' => 'Manutenção de Compressores na Parada de Fim de Ano', 'image' => 's1-img-1-opt.jpg'],
+  ['slug' => 'como-religar-compressor-apos-parada-prolongada', 'title' => 'Como Religar o Compressor Após Parada Prolongada', 'image' => 's1-img-2-opt.jpg'],
+  ['slug' => 'compressor-de-parafuso-nao-alivia', 'title' => 'Compressor de Parafuso Não Alivia: Causas e Diagnóstico', 'image' => 's1-img-3-opt.jpg'],
+  ['slug' => 'separador-de-oleo-compressor-parafuso', 'title' => 'Separador de Óleo do Compressor de Parafuso', 'image' => 's1-img-1-opt.jpg'],
+  ['slug' => 'plano-de-contingencia-ar-comprimido', 'title' => 'Plano de Contingência de Ar Comprimido na Indústria', 'image' => 's1-img-2-opt.jpg'],
   ['slug' => 'sinais-de-manutencao-em-compressor-de-ar', 'title' => 'Sinais de Manutenção em Compressor de Ar: Quando Agir', 'image' => 's1-img-1-opt.jpg'],
   ['slug' => 'compressor-subdimensionado', 'title' => 'Compressor Subdimensionado: Sinais e Como Corrigir', 'image' => 's1-img-2-opt.jpg'],
   ['slug' => 'quando-trocar-compressor-de-ar-industrial', 'title' => 'Quando Trocar o Compressor de Ar Industrial?', 'image' => 's1-img-3-opt.jpg'],
@@ -182,7 +187,8 @@ details {
   </div>
 </div>
          
-       <div class="fx-serve-1-area fix p-relative pt-120 pb-20">
+       <div class="fx-serve-1-area fix p-relative pt-120 pb-20 manstec-ornament-anchor">
+            @include('includes.christmas-ornament', ['ornament' => 'star', 'position' => 'right'])
 
             <div class="container fx-container-1">
 

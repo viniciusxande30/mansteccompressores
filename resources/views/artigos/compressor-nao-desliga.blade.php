@@ -17,6 +17,7 @@ $articleSections = [
  ['title' => 'Como prevenir recorrências', 'paragraphs' => ['Inspecionar controles, registrar pressões e manter a rotina preventiva reduz falhas. A comparação entre pressão do compressor, reservatório e pontos de uso também ajuda a localizar desvios no sistema.'], 'items' => []],
 ];
 $articleRelatedText = 'Entenda a função do <a href="'.URL('/').'/blog/pressostato-do-compressor-de-ar">pressostato do compressor</a>, conheça a <a href="'.URL('/').'/blog/valvula-de-seguranca-do-compressor-de-ar">válvula de segurança</a>, veja como identificar <a href="'.URL('/').'/blog/vazamentos-de-ar-comprimido">vazamentos de ar comprimido</a> e investigue um <a href="'.URL('/').'/blog/compressor-ligando-e-desligando-toda-hora">compressor ligando e desligando toda hora</a>.';
+$articleRelatedText .= ' Veja também <a href="'.URL('/').'/blog/compressor-de-parafuso-nao-alivia">compressor de parafuso que não entra em alívio</a>.';
 @endphp
 @include('includes.top')
 @include('includes.article-cluster-template')

@@ -17,6 +17,7 @@ $articleSections = [
  ['title' => 'Atendimento urgente ou manutenção programada?', 'paragraphs' => ['A urgência resolve a falha atual. A manutenção programada reduz a chance de ela se repetir e costuma ter custo menor por permitir planejamento de peças, equipe e janela de produção.'], 'items' => []],
 ];
 $articleRelatedText = 'Confira as <a href="'.URL('/').'/blog/falhas-comuns-e-como-evitar">falhas comuns em compressores</a>, organize uma <a href="'.URL('/').'/blog/manutencao-preventiva-compressores">manutenção preventiva</a> e saiba quando vale ter um <a href="'.URL('/').'/blog/contrato-manutencao-compressores">contrato de manutenção</a>.';
+$articleRelatedText .= ' Veja também <a href="'.URL('/').'/blog/plano-de-contingencia-ar-comprimido">plano de contingência para ar comprimido</a>.';
 @endphp
 @include('includes.top')
 @include('includes.article-cluster-template')

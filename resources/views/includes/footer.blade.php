@@ -4,6 +4,10 @@
 
         </main>
 
+        @if (\App\Support\ChristmasTheme::isActive())
+            @include('includes.christmas-banner')
+        @endif
+
         <div class="fx-gap-12"></div>
 
         @php $siteUrl = rtrim((string) env('APP_URL', url('/')), '/'); @endphp

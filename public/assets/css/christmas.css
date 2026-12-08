@@ -1,0 +1,192 @@
+.manstec-festive .skip-link:not(:focus) {
+  top: 0;
+  transform: translateY(-150%);
+}
+
+.manstec-festive .fx-header-2-area::after {
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  content: "";
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, #de9d41 25%, #ffe3a0 50%, #de9d41 75%, transparent);
+  opacity: .8;
+}
+
+.manstec-festive .fx-hero-2-slider-item-pera > span,
+.manstec-festive .fx-hero-2-slider-item-btn span {
+  transform: none;
+}
+
+.manstec-ornament-anchor {
+  position: relative;
+}
+
+.manstec-ornament {
+  position: absolute;
+  top: 10px;
+  z-index: 2;
+  display: block;
+  width: 72px;
+  height: 96px;
+  background-image: url("../img/christmas/natal-icones.webp");
+  background-repeat: no-repeat;
+  background-size: 400% 100%;
+  pointer-events: none;
+}
+
+.manstec-ornament--left {
+  left: clamp(16px, 4vw, 68px);
+}
+
+.manstec-ornament--right {
+  right: clamp(16px, 4vw, 68px);
+}
+
+.manstec-ornament--star {
+  background-position: 0 50%;
+}
+
+.manstec-ornament--bauble {
+  background-position: 33.333% 50%;
+}
+
+.manstec-ornament--sprig {
+  background-position: 66.667% 50%;
+}
+
+.manstec-ornament--gift {
+  background-position: 100% 50%;
+}
+
+.manstec-christmas {
+  width: 100%;
+  max-width: 1406px;
+  margin: 0 auto;
+  padding: 12px 15px 0;
+}
+
+.manstec-christmas__card {
+  position: relative;
+  min-height: 316px;
+  overflow: hidden;
+  border: 1px solid rgba(126, 175, 223, .26);
+  border-radius: 24px;
+  background: #061831;
+  box-shadow: 0 20px 50px rgba(0, 21, 48, .16);
+}
+
+.manstec-christmas__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 56%;
+}
+
+.manstec-christmas__card::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  background: linear-gradient(90deg, rgba(2, 17, 38, .98) 0%, rgba(2, 20, 45, .9) 37%, rgba(2, 20, 45, .2) 72%, rgba(2, 20, 45, .08) 100%);
+}
+
+.manstec-christmas__content {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+  padding: 48px clamp(24px, 5vw, 70px);
+}
+
+.manstec-christmas__eyebrow {
+  display: block;
+  margin: 0 0 14px;
+  color: #f6c77c;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.manstec-christmas__title {
+  margin: 0 0 12px;
+  color: #fff;
+  font-size: clamp(28px, 3vw, 45px);
+  line-height: 1.08;
+}
+
+.manstec-christmas__text {
+  max-width: 520px;
+  margin: 0 0 22px;
+  color: #e6eef8;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.manstec-christmas__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 44px;
+  padding: 10px 19px;
+  border: 1px solid rgba(255, 224, 163, .65);
+  border-radius: 8px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.manstec-christmas__link:hover,
+.manstec-christmas__link:focus-visible {
+  border-color: #ffd179;
+  background: #ffd179;
+  color: #071d3c;
+}
+
+.manstec-christmas__link:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 767px) {
+  .manstec-ornament {
+    top: 2px;
+    width: 45px;
+    height: 60px;
+  }
+
+  .manstec-ornament--left {
+    left: 12px;
+  }
+
+  .manstec-ornament--right {
+    right: 12px;
+  }
+
+  .manstec-christmas__card {
+    min-height: 390px;
+    border-radius: 18px;
+  }
+
+  .manstec-christmas__image {
+    object-position: 18% bottom;
+  }
+
+  .manstec-christmas__card::after {
+    background: linear-gradient(180deg, rgba(2, 17, 38, .98) 0%, rgba(2, 20, 45, .93) 48%, rgba(2, 20, 45, .15) 100%);
+  }
+
+  .manstec-christmas__content {
+    padding: 30px 24px 160px;
+  }
+
+  .manstec-christmas__text {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+}

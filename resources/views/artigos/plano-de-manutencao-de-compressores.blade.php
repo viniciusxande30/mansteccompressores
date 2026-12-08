@@ -17,6 +17,7 @@ $articleSections = [
  ['title' => 'Revise o plano com base nos resultados', 'paragraphs' => ['Indicadores como paradas, consumo, horas em carga e custo de manutenção mostram se a estratégia está funcionando. A revisão periódica permite corrigir intervalos e priorizar melhorias.'], 'items' => []],
 ];
 $articleRelatedText = 'Aprofunde a estratégia com <a href="'.URL('/').'/blog/manutencao-preditiva-compressores">manutenção preditiva de compressores</a>, o conteúdo sobre <a href="'.URL('/').'/blog/monitoramento-remoto-de-compressores">monitoramento remoto</a> e o guia de <a href="'.URL('/').'/blog/contrato-manutencao-compressores">contrato de manutenção</a>.';
+$articleRelatedText .= ' Veja também <a href="'.URL('/').'/blog/manutencao-compressores-parada-fim-de-ano">planejamento de manutenção na parada de fim de ano</a>.';
 @endphp
 @include('includes.top')
 @include('includes.article-cluster-template')

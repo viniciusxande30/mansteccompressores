@@ -25,6 +25,7 @@ $articleSections = [
     ['title' => 'Como organizar a correção?', 'paragraphs' => ['Primeiro, identifique em quais pontos a contaminação é percebida e se ela é contínua ou ocorre em determinadas condições. Em seguida, avalie o compressor, o sistema de separação, os filtros, os drenos e o percurso até o ponto de uso.', 'Após a correção, um plano de troca de elementos e acompanhamento da qualidade do ar ajuda a evitar recorrência.'], 'items' => []],
 ];
 $articleRelatedText = 'Veja como funciona o <a href="' . $siteBaseUrl . '/blog/filtro-coalescente-em-ar-comprimido">filtro coalescente</a>, compare <a href="' . $siteBaseUrl . '/blog/secador-refrigerado-vs-adsorcao">tipos de secador de ar comprimido</a> e consulte o guia sobre <a href="' . $siteBaseUrl . '/blog/qualidade-do-ar-comprimido">qualidade do ar comprimido</a>.';
+$articleRelatedText .= ' Veja também <a href="'.URL('/').'/blog/separador-de-oleo-compressor-parafuso">separador de óleo do compressor de parafuso</a>.';
 $articleRelatedLinks = [
     ['url' => $siteBaseUrl . '/blog/compressor-consumindo-muito-oleo', 'title' => 'Compressor consumindo muito óleo', 'description' => 'Conheça sinais que justificam investigar o equipamento.'],
     ['url' => $siteBaseUrl . '/blog/troca-de-filtros-compressor-de-ar', 'title' => 'Troca de filtros do compressor', 'description' => 'Veja por que a manutenção dos filtros influencia o tratamento de ar.'],

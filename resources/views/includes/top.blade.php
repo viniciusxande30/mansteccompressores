@@ -62,6 +62,9 @@
             '/assets/css/custom_style.css',
             '/assets/css/style.css',
         ];
+        if (\App\Support\ChristmasTheme::isActive()) {
+            $criticalStyles[] = '/assets/css/christmas.css?v=20261208-2';
+        }
     @endphp
     <title>{{ $pageTitle }}</title>
     <meta name="description" content="{{ $pageDescription }}">
@@ -209,7 +212,7 @@
     @endforeach
 </head>
 
-    <body class="fd-home-1" >
+    <body class="fd-home-1{{ \App\Support\ChristmasTheme::isActive() ? ' manstec-festive' : '' }}" >
         <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
 
         <div id="cotacao-modal" class="cotacao-modal-bg" style="display: none;">

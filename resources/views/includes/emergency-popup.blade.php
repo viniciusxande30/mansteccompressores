@@ -1,4 +1,8 @@
-@php $siteUrl = rtrim((string) env('APP_URL', url('/')), '/'); @endphp
+@php
+  $siteUrl = rtrim((string) env('APP_URL', url('/')), '/');
+  $popupChristmasActive = \App\Support\ChristmasTheme::isActive();
+  $popupBannerIs2027 = $popupChristmasActive && \App\Support\ChristmasTheme::uses2027Artwork();
+@endphp
 <style>
 .manstec-lead-fab {
   position: fixed;
@@ -425,6 +429,179 @@ body.manstec-popup-open .cbh-phone {
 }
 </style>
 
+@if ($popupChristmasActive)
+<style>
+body.manstec-festive .manstec-lead-modal .modal-dialog {
+  max-width: min(960px, calc(100% - 24px));
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-holiday {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 0;
+  max-height: none;
+  padding: 0;
+  aspect-ratio: auto;
+  background: #06172d;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-holiday img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-holiday .manstec-popup-close {
+  background: #fff;
+  border-color: #fff;
+  color: #0c2545;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-layout {
+  grid-template-columns: 40% 60%;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-side {
+  padding: 18px 20px;
+  background: linear-gradient(160deg, #0b2b56, #0f437f 60%, #1e5da3);
+  color: #fff;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-title {
+  margin-bottom: 8px;
+  color: #fff;
+  font-size: 25px;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-text {
+  margin-bottom: 12px;
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-list {
+  margin-bottom: 12px;
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-list li {
+  margin-bottom: 5px;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-emergency-box {
+  display: block;
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid rgba(255, 255, 255, .28);
+  background: rgba(255, 255, 255, .13);
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-emergency-box .manstec-emergency-title {
+  margin: 0 0 7px;
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-emergency-box a {
+  display: block;
+  margin-bottom: 3px;
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-form-wrap {
+  padding: 20px;
+  background: #fff;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-form-wrap h4 {
+  color: #0d2b55;
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-form-wrap > p {
+  margin: 5px 0 12px;
+  color: #375678;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-form {
+  gap: 9px;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-form input:not([hidden]),
+body.manstec-festive .manstec-lead-modal .manstec-popup-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  color: #0f2740;
+  border: 1px solid #d3deec;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 14px;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-form input:not([hidden]) {
+  height: 44px;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-form textarea {
+  display: block;
+  min-height: 72px;
+  height: 72px;
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-form input:focus,
+body.manstec-festive .manstec-lead-modal .manstec-popup-form textarea:focus {
+  border-color: #ff7a18;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 122, 24, .16);
+}
+
+body.manstec-festive .manstec-lead-modal .manstec-popup-submit {
+  min-height: 44px;
+  padding: 10px 14px;
+  line-height: 1.3;
+}
+
+@media (max-width: 767px) {
+  body.manstec-festive .manstec-lead-modal .modal-dialog {
+    max-width: 100%;
+  }
+
+  body.manstec-festive .manstec-lead-modal .manstec-popup-layout,
+  body.manstec-festive .manstec-lead-modal .manstec-popup-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  body.manstec-festive .manstec-lead-modal .manstec-popup-side,
+  body.manstec-festive .manstec-lead-modal .manstec-popup-form-wrap {
+    padding: 16px 14px;
+  }
+
+  body.manstec-festive .manstec-lead-modal .manstec-popup-title {
+    font-size: 19px;
+  }
+
+  body.manstec-festive .manstec-lead-modal .manstec-popup-form-wrap h4 {
+    font-size: 20px;
+  }
+}
+</style>
+@endif
+
 <button type="button" class="manstec-lead-fab" data-manstec-popup-open data-bs-toggle="modal" data-bs-target="#manstec-contact-popup">
   Atendimento de emerg&ecirc;ncia
   <span>Fale agora com um especialista</span>
@@ -434,9 +611,17 @@ body.manstec-popup-open .cbh-phone {
   <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-xl modal-fullscreen-sm-down">
     <div class="modal-content manstec-popup-card">
       <div class="modal-body">
+        @if ($popupChristmasActive)
+          <div class="manstec-popup-holiday">
+            <img src="{{ $siteUrl }}/assets/img/christmas/{{ $popupBannerIs2027 ? 'natal-manstec-2027.webp' : 'natal-hero.webp' }}" alt="{{ $popupBannerIs2027 ? 'Manstec deseja um Feliz Natal e novas conquistas em 2027.' : 'Manstec deseja boas festas.' }}" width="1800" height="600" loading="lazy" decoding="async">
+            <button type="button" class="manstec-popup-close" aria-label="Fechar formul&aacute;rio" data-bs-dismiss="modal" data-manstec-popup-close>&times;</button>
+          </div>
+        @endif
         <div class="manstec-popup-layout">
           <div class="manstec-popup-side">
+            @if (!$popupChristmasActive)
             <button type="button" class="manstec-popup-close" aria-label="Fechar formul&aacute;rio" data-bs-dismiss="modal" data-manstec-popup-close>&times;</button>
+            @endif
             <span class="manstec-popup-badge"><i class="fa-solid fa-bolt"></i> Atendimento priorit&aacute;rio</span>
             <h3 class="manstec-popup-title" id="manstec-popup-title">Fale com a MANSTEC agora</h3>
             <p class="manstec-popup-text">Conte sua necessidade e nosso time t&eacute;cnico retorna com o melhor caminho para reduzir paradas e riscos operacionais.</p>
@@ -447,44 +632,14 @@ body.manstec-popup-open .cbh-phone {
               <li>Proposta objetiva para a&ccedil;&atilde;o imediata.</li>
             </ul>
 
-            <div class="manstec-emergency-box">
-              <p class="manstec-emergency-title">Telefones de emerg&ecirc;ncia</p>
-              <a href="tel:+351969558556"><i class="fa-light fa-phone-volume"></i> +351 969 558 556</a>
-              <a href="tel:+5511959781897"><i class="fa-light fa-phone-volume"></i> +55 (11) 95978-1897</a>
-              <a href="tel:+551146478222"><i class="fa-light fa-phone-volume"></i> +55 (11) 4647-8222</a>
-            </div>
+            @include('includes.emergency-popup-phones')
           </div>
 
           <div class="manstec-popup-form-wrap">
             <h4>Formul&aacute;rio de contato</h4>
             <p>Preencha os dados abaixo para receber contato do nosso especialista.</p>
 
-            @if(isset($success) && $success)
-              <div class="alert alert-success">
-                Solicita&ccedil;&atilde;o enviada com sucesso! Entraremos em contato em breve.
-              </div>
-            @endif
-
-            <form action="{{ $siteUrl }}/send-email-home" method="POST" class="manstec-popup-form">
-              <input type="text" name="id" value="form_popup_home" hidden>
-              <input type="text" name="subject" value="Popup Site - Contato de emerg&ecirc;ncia" hidden>
-
-              <div class="manstec-popup-grid-2">
-                <input type="text" name="name" placeholder="Nome" required>
-                <input type="text" name="company" placeholder="Empresa" required>
-              </div>
-
-              <input type="text" name="address" placeholder="Endere&ccedil;o" required>
-
-              <div class="manstec-popup-grid-2">
-                <input type="tel" name="phone" placeholder="Telefone" required>
-                <input type="email" name="email" placeholder="E-mail" required>
-              </div>
-
-              <textarea name="description" placeholder="Uma breve descri&ccedil;&atilde;o do que precisa" required></textarea>
-              <button type="submit" class="manstec-popup-submit">Quero falar com um especialista</button>
-            </form>
-            <p class="manstec-popup-note">Atendimento comercial: seg. a sex., 7h30 &agrave;s 17h20.</p>
+            @include('includes.emergency-popup-form')
           </div>
         </div>
       </div>
