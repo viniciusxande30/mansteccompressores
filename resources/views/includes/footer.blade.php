@@ -10,14 +10,18 @@
 
         <div class="fx-gap-12"></div>
 
-        @php $siteUrl = rtrim((string) env('APP_URL', url('/')), '/'); @endphp
+        @php
+            $siteUrl = rtrim((string) env('APP_URL', url('/')), '/');
+            $footerChristmasActive = \App\Support\ChristmasTheme::isActive();
+            $footerLogo = $footerChristmasActive ? '/assets/img/christmas/manstec-logo-natal.webp' : '/assets/img/manstec-opt.webp';
+        @endphp
         <div class="fx-footer-1-area fix bg-default" data-background="{{ $siteUrl }}/assets/img/footer/f2-bg-1-opt.webp">
             <div class="container fx-container-1">
                 <div class="fx-footer-1-widget pt-120 pb-95">
                     <div class="fx-footer-1-widget-single has-footer-2">
                         <div class="fx-footer-1-logo fix txxaslideup">
                             <a class="txxaslideup-item fx-cube-1" href="{{ url('/') }}" aria-label="Manstec Compressores">
-                                <img src="{{ $siteUrl }}/assets/img/manstec-opt.webp" alt="Manstec Compressores de Ar" width="160" height="160" loading="lazy" decoding="async" style="width:160px;height:auto;">
+                                <img src="{{ $siteUrl . $footerLogo }}" alt="Manstec Compressores de Ar" width="{{ $footerChristmasActive ? 480 : 160 }}" height="{{ $footerChristmasActive ? 328 : 160 }}" loading="lazy" decoding="async" style="width:160px;height:auto;{{ $footerChristmasActive ? 'filter:drop-shadow(0 0 1px rgba(255,255,255,.9));' : '' }}">
                             </a>
                         </div>
                     </div>

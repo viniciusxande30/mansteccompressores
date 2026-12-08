@@ -38,6 +38,8 @@
         $pageCanonical = $canonicalUrl ?? $siteUrl . ($requestPath ? '/' . $requestPath : '');
         $pageImage = $metaImage ?? $siteUrl . '/assets/img/manstec.png';
         $pageType = $schemaType ?? 'website';
+        $christmasThemeActive = \App\Support\ChristmasTheme::isActive();
+        $headerLogo = $christmasThemeActive ? '/assets/img/christmas/manstec-logo-natal.webp' : '/assets/img/manstec-opt.webp';
         $schemaAbout = $schemaAbout ?? [];
         $schemaMentions = $schemaMentions ?? [];
         $articleLocation = $articleLocation ?? null;
@@ -62,7 +64,7 @@
             '/assets/css/custom_style.css',
             '/assets/css/style.css',
         ];
-        if (\App\Support\ChristmasTheme::isActive()) {
+        if ($christmasThemeActive) {
             $criticalStyles[] = '/assets/css/christmas.css?v=20261208-2';
         }
     @endphp
@@ -212,7 +214,7 @@
     @endforeach
 </head>
 
-    <body class="fd-home-1{{ \App\Support\ChristmasTheme::isActive() ? ' manstec-festive' : '' }}" >
+    <body class="fd-home-1{{ $christmasThemeActive ? ' manstec-festive' : '' }}" >
         <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
 
         <div id="cotacao-modal" class="cotacao-modal-bg" style="display: none;">
@@ -255,7 +257,7 @@
                 <div class="fx-header-2-wrap">
                     <div class="fx-header-2-logo-box">
                         <a href="{{ url('/') }}" aria-label="Manstec Compressores" class="fx-header-2-main-logo">
-                            <img src="{{ $siteUrl }}/assets/img/manstec-opt.webp" alt="Manstec Compressores de Ar" width="150" height="150" decoding="async" fetchpriority="high" style="width:150px;height:auto;">
+                            <img src="{{ $siteUrl . $headerLogo }}" alt="Manstec Compressores de Ar" width="{{ $christmasThemeActive ? 480 : 150 }}" height="{{ $christmasThemeActive ? 328 : 150 }}" decoding="async" fetchpriority="high" style="width:150px;height:auto;{{ $christmasThemeActive ? 'filter:drop-shadow(0 0 1px rgba(255,255,255,.9));' : '' }}">
                         </a>
                     </div>
 
